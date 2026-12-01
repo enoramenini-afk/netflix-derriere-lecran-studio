@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Netflix : derrière l’écran — Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Studio, accueil"><span class="brand-mark">N</span><span class="brand-name">STUDIO <i>·</i> DOCU</span></a>
+      <div class="top-actions"><span class="save-state"><span class="status-dot"></span><span id="saveState">Projet prêt</span></span><button class="button button-quiet" id="saveButton">Enregistrer</button></div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> STUDIO DE MONTAGE IA</div>
+          <h1>Une histoire.<br><em>Un écran.</em></h1>
+          <p>Composez votre documentaire cinématographique, scène après scène. Votre texte reste intact et chaque élément du montage demeure modifiable.</p>
+          <div class="hero-meta"><span>DOCUMENTAIRE</span><b>·</b><span>16:9</span><b>·</b><span>FRANÇAIS</span></div>
+        </div>
+        <div class="hero-art" aria-label="Aperçu de l’ambiance rouge et noire">
+          <div class="art-glow"></div><div class="film-orbit orbit-one"></div><div class="film-orbit orbit-two"></div>
+          <div class="hero-n">N</div><div class="art-caption">UNE MARQUE<br>À L’ÉCRAN</div>
+          <div class="art-index">01 — 03</div>
+        </div>
+      </section>
+
+      <section class="project-strip">
+        <div><span class="section-label">VOTRE PROJET</span><input id="projectTitle" class="title-input" value="Netflix : derrière l’écran" aria-label="Titre du projet"></div>
+        <div class="target-control"><label for="targetMinutes">Durée cible</label><div class="minutes"><input id="targetMinutes" type="number" min="1" max="10" value="3"><span>min</span></div></div>
+        <div class="format-pill"><span class="format-icon">▱</span><div><b>Paysage</b><small>1920 × 1080</small></div></div>
+      </section>
+
+      <section class="workspace">
+        <div class="workspace-heading"><div><span class="section-label">LE MONTAGE</span><h2>Votre scénario, en images.</h2></div><div class="scene-count" id="sceneCount">11 scènes · 3 parties</div></div>
+        <div class="parts" id="parts"></div>
+      </section>
+
+      <section class="production-panel">
+        <div class="production-copy"><span class="section-label">PRÊT À PRODUIRE</span><h2>Donnez vie au récit.</h2><p>Les images et la voix sont générées à la demande. Votre clé API sert uniquement pendant la génération et n’est pas enregistrée dans le projet.</p></div>
+        <div class="production-controls">
+          <label class="key-label" for="apiKey">Clé API OpenAI <span>elle reste dans cet onglet</span></label>
+          <div class="key-row"><input id="apiKey" type="password" autocomplete="off" placeholder="sk-…"><button class="button button-quiet" id="showKey" type="button">Afficher</button></div>
+          <p class="cost-note">La génération d’images et de voix utilise votre compte API et peut entraîner des frais.</p>
+          <div class="production-buttons"><button class="button button-secondary" id="imagesButton"><span>✦</span> Générer les images</button><button class="button button-secondary" id="voiceButton"><span>◖</span> Générer la voix off</button><button class="button button-primary" id="exportButton"><span>▶</span> Exporter la vidéo</button></div>
+        </div>
+      </section>
+
+      <section class="deliverables" id="deliverables" hidden>
+        <div><span class="section-label">EXPORT TERMINÉ</span><h2>Le film est prêt.</h2></div>
+        <div class="download-links"><a id="videoLink" class="button button-primary" download>↧ Télécharger la vidéo MP4</a><a id="voiceLink" class="button button-quiet" href="/output/narration.mp3" download>Voix off MP3</a><a class="button button-quiet" href="/output/narration.txt" download>Scénario TXT</a></div>
+      </section>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+    <footer><span>STUDIO · DOCU</span><span>Un projet local · vos fichiers restent sur cet ordinateur</span></footer>
+  </div>
+  <script src="/studio.js" defer></script>
+</body>
+</html>

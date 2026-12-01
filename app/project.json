@@ -1,0 +1,83 @@
+{
+  "title": "Netflix : derrière l’écran",
+  "targetSeconds": 180,
+  "scenes": [
+    {
+      "id": "ouverture-1997",
+      "part": "Partie 1 · L’identité de Netflix",
+      "title": "Tout commence en 1997",
+      "narration": "Tout commence en 1997. Une entreprise américaine décide de transformer la manière dont le monde regarde des films.\n\nSon nom ? Netflix.",
+      "prompt": "A cinematic documentary establishing shot: a dark archival film room in 1997, a single red beam of light crossing rows of film reels and a vintage television, evocative of the beginning of a global streaming revolution, photorealistic, elegant, black and deep red palette, dramatic suspense lighting, wide 16:9 composition, no readable text, no logos, no watermark, no recognizable copyrighted characters."
+    },
+    {
+      "id": "naissance-entreprise",
+      "part": "Partie 1 · L’identité de Netflix",
+      "title": "Une entreprise californienne",
+      "narration": "Créée le 29 août 1997, cette entreprise privée à but lucratif a son siège social à Los Gatos, en Californie.",
+      "prompt": "Cinematic aerial documentary view of Los Gatos, California at golden hour, a quiet early internet-era office building among trees and low hills, subtle vintage 1990s details, polished documentary photography, deep black shadows with restrained crimson highlights, wide 16:9, no readable text, no logos, no watermark."
+    },
+    {
+      "id": "contenus-numeriques",
+      "part": "Partie 1 · L’identité de Netflix",
+      "title": "Des histoires sur tous les écrans",
+      "narration": "Aujourd'hui, Netflix est devenu un acteur majeur du secteur tertiaire, spécialisé dans la production et la diffusion de films, séries et autres contenus numériques.\n\nAccessible grâce à son site internet et à son application, Netflix s'est imposé dans le quotidien de millions de personnes.\n\nMais comment cette entreprise réussit-elle à attirer et fidéliser autant d'abonnés ?",
+      "prompt": "A sweeping cinematic collage of diverse original film and television worlds reflected across a living-room television, laptop, tablet and phone, people watching together from behind in silhouette, contemporary global entertainment, richly composed documentary still, dramatic crimson red accents against deep black, wide 16:9, no readable text, no brand marks, no recognizable copyrighted characters, no watermark."
+    },
+    {
+      "id": "produit",
+      "part": "Partie 2 · Le marketing mix : les 4P",
+      "title": "1 · Le produit",
+      "narration": "Pour conquérir son public, Netflix mise sur une stratégie bien précise : son marketing mix.\n\nPremière étape : le produit.\n\nNetflix propose un service de streaming permettant de regarder des films, séries et documentaires. L'entreprise développe également des jeux vidéo et des produits dérivés inspirés de ses univers.",
+      "prompt": "Premium cinematic still life representing a streaming entertainment product: a large television showing an abstract grid of colorful original-looking film thumbnails, a game controller and tasteful collectible objects in foreground, no legible interface text, dramatic red rim light, black studio setting, cinematic documentary photography, wide 16:9, no actual logos, no recognizable copyrighted characters, no watermark."
+    },
+    {
+      "id": "prix",
+      "part": "Partie 2 · Le marketing mix : les 4P",
+      "title": "2 · Le prix",
+      "narration": "Deuxième étape : le prix.\n\nNetflix propose plusieurs abonnements pour s'adapter à différents budgets : 7,99 euros avec publicité, 14,99 euros pour l'offre standard et 21,99 euros pour l'offre premium.",
+      "prompt": "Three elegant illuminated choice cards floating in a dark cinematic space to suggest different subscription tiers, subtle coin-like reflections and a small screen with a generic streaming image, do not put any numbers or text in the image, restrained Netflix-red and black palette, documentary advertising photography, wide 16:9, no logos, no watermark."
+    },
+    {
+      "id": "distribution",
+      "part": "Partie 2 · Le marketing mix : les 4P",
+      "title": "3 · La distribution",
+      "narration": "Troisième étape : la distribution.\n\nTout se passe en ligne. Grâce à son site et à son application, Netflix est accessible sur smartphones, ordinateurs, tablettes, télévisions et consoles.",
+      "prompt": "A cinematic still-life lineup of smartphone, laptop, tablet, large television and game console, each reflecting the same abstract streaming scene, connected by fine glowing red light trails across a dark room, premium documentary photography, wide 16:9, no readable text, no logos, no watermark."
+    },
+    {
+      "id": "communication",
+      "part": "Partie 2 · Le marketing mix : les 4P",
+      "title": "4 · La communication",
+      "narration": "Dernière étape : la communication.\n\nBandes-annonces, affiches, réseaux sociaux, publicités et campagnes originales… Netflix sait comment faire parler de ses productions et donner envie de les regarder.",
+      "prompt": "A cinematic wall of film posters and social media screens in a city at night, passersby stopping to look, the posters use abstract imagery without text, striking campaign launch atmosphere, deep black, vivid red light and a few warm highlights, documentary photography, wide 16:9, no logos, no watermark, no recognizable copyrighted characters."
+    },
+    {
+      "id": "identite-visuelle",
+      "part": "Partie 3 · La stratégie de marque",
+      "title": "Une identité reconnaissable",
+      "narration": "Mais Netflix ne vend pas seulement des abonnements. Netflix construit une marque.\n\nSon identité visuelle repose sur un symbole : le N courbé, accompagné de son logotype en lettres capitales, de son rouge signature et d'un univers dominé par le noir.\n\nCette identité simple et reconnaissable permet à Netflix d'être identifié dans le monde entier.",
+      "prompt": "An abstract elegant red ribbon folded into a subtle letter-like curve against a nearly black background, premium close-up with cinematic highlights, visual metaphor for a globally recognizable entertainment brand, do not render any literal letters, wordmarks or logos, wide 16:9, no text, no watermark."
+    },
+    {
+      "id": "image-de-marque",
+      "part": "Partie 3 · La stratégie de marque",
+      "title": "Une marque qui se distingue",
+      "narration": "Son image de marque repose sur le divertissement, l'innovation, la diversité et l'accessibilité.\n\nPour se démarquer, Netflix mise sur trois éléments essentiels : la personnalisation de ses contenus selon les goûts de ses abonnés, la création de productions originales et une communication adaptée aux cultures de chaque pays.",
+      "prompt": "A cinematic global mosaic of diverse viewers and original-looking entertainment scenes, subtle personalized thumbnail cards adapting to each viewer, connected by a glowing red thread across continents, themes of entertainment, innovation, diversity and accessibility, dramatic black and red documentary style, wide 16:9, no text, no logos, no recognizable copyrighted characters, no watermark."
+    },
+    {
+      "id": "relation-abonnes",
+      "part": "Partie 3 · La stratégie de marque",
+      "title": "Créer une relation durable",
+      "narration": "L'objectif ? Créer une relation avec ses abonnés, leur donner envie de rester… et faire de Netflix une marque incontournable du divertissement.",
+      "prompt": "A family and friends watching a captivating story together in a dark cozy living room, their faces lit by a screen in warm red highlights, emotional connection and shared entertainment, cinematic documentary still, black and crimson color palette, wide 16:9, no readable text, no logos, no watermark."
+    },
+    {
+      "id": "fin-du-film",
+      "part": "Fin du film",
+      "title": "Netflix : derrière l’écran",
+      "narration": "Netflix. Bien plus qu'une plateforme. Une marque qui transforme chaque écran en histoire.\n\nEt voilà, vous venez de découvrir Netflix sous toutes ses coutures !\n\nPas besoin de Netflix ce soir, vous venez de vous faire toute la plateforme en 3 minutes !",
+      "prompt": "A dramatic cinematic finale: a dark theater with a single luminous red screen fading into black, a subtle trail of red light resembling a story unfolding across a screen, elegant suspense-trailer ending, premium film still, wide 16:9, leave generous negative space at center for an editor-added title, no text, no actual logos, no watermark."
+    }
+  ]
+}

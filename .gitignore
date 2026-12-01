@@ -1,0 +1,22 @@
+app/output/
+app/node_modules/
+app/.env
+app/env/
+app/venv/
+logs/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# Local agent instructions and source prompt; project content is in app/project.json.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+QWEN.md
+SPEC.md
+.clinerules
+.cursorrules
+.geminiignore
+.windsurfrules
